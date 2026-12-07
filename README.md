@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:3B4A1F,35:556B2F,70:8A9A5B,100:E8DCC0&text=Lakshita&fontColor=F5F5DC&fontSize=84&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20in%20the%20making%20%7C%20Computer%20Vision%20%7C%20Document%20AI&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Lakshita banner"/>
+<img src="./banner.svg" width="100%" alt="Lakshita banner"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=6B8E23&center=true&vCenter=true&width=760&height=50&lines=Teaching+machines+to+read+engineering+drawings;YOLOv8+%E2%80%A2+OpenCV+%E2%80%A2+LLM+Fine-tuning;B.Tech+CSE+(AI+%26+ML)+%7C+Class+of+2028;Hackathon+builder.+Debater.+Leader.;Let's+build+something+useful" alt="Typing SVG"/>
@@ -231,6 +231,6 @@ Recovery engine for damaged **DVR/NVR drives** and corrupted disk images: file c
 
 > *"Teaching machines to see what engineers draw."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:E8DCC0,50:8A9A5B,100:3B4A1F&section=footer&reversal=true" width="100%" alt="footer"/>
+<img src="./footer.svg" width="100%" alt="footer"/>
 
 </div>
